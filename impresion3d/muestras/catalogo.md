@@ -4,4 +4,4 @@
 
 | Modelo | Miniatura |
 |--------|-------------|
-| [Fractal](<fractal (ejemplo)/fractal.md>) | <a href="fractal (ejemplo)/image.png"><img src="fractal (ejemplo)/image.png" alt="Fractal (ejemplo)" width="120" style="max-width:120px;height:auto;"></a> |
+| [Fractal](<fractal (ejemplo)/fractal.md>) | <a href="https://cdn.thingiverse.com/assets/cc/f4/23/2f/8c/large_display_Hornet_Needle_photo_01.png"><img src="fractal (ejemplo)/image.png" alt="Fractal (ejemplo)" width="120" style="max-width:120px;height:auto;"></a> |
